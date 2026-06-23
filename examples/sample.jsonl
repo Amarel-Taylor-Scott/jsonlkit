@@ -1,0 +1,5 @@
+{"id": 1, "user": {"name": "alice", "age": 30}, "tags": ["a", "b"]}
+{"id": 2, "user": {"name": "bob", "age": 25}, "tags": ["b", "c"]}
+{"id": 3, "user": {"name": "carol", "age": 40}, "tags": ["a"]}
+{this is not valid json}
+{"id": 5, "user": {"name": "dave"}, "tags": []}
